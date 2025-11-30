@@ -1,0 +1,186 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "MediPlus",
+      "persona": "E1: The Anti-AI Designer",
+      "archetype": "Organic & Earthy (Trust, Growth, Calm)",
+      "core_values": ["Fusion over Imitation", "Emotion First", "Content is King", "Zoom In", "Negative Space", "Contrast"]
+    },
+    "typography": {
+      "headings": {
+        "family": "Outfit, sans-serif",
+        "weights": [600, 700],
+        "usage": "Headings (h1-h6), Hero Text, Big Stats",
+        "letter_spacing": "tracking-tight",
+        "line_height": "leading-none"
+      },
+      "body": {
+        "family": "Public Sans, sans-serif",
+        "weights": [400, 500],
+        "usage": "Paragraphs, UI Labels, Data Tables, Inputs",
+        "letter_spacing": "tracking-normal",
+        "line_height": "leading-relaxed"
+      },
+      "mono": {
+        "family": "JetBrains Mono, monospace",
+        "usage": "Code snippets, Medical IDs, Order Numbers"
+      },
+      "installation": "Import via Google Fonts in index.css: @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Public+Sans:wght@400;500;600&family=JetBrains+Mono&display=swap');"
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#1A4D2E",
+          "foreground": "#FFFFFF",
+          "description": "Deep Forest Green - Trust, Nature, Stability. Use for Brand Headers, Active States."
+        },
+        "secondary": {
+          "DEFAULT": "#E8F3F1",
+          "foreground": "#1A4D2E",
+          "description": "Soft Sage - Backgrounds for cards, secondary buttons."
+        },
+        "accent": {
+          "DEFAULT": "#E07A5F",
+          "foreground": "#FFFFFF",
+          "description": "Warm Terracotta - PRIMARY CTA COLOR. Use for 'Book Now', 'Buy', 'Emergency'."
+        },
+        "background": {
+          "DEFAULT": "#F9F9F7",
+          "dark": "#0F1210",
+          "description": "Warm Off-White (Paper) / Deep Organic Black"
+        },
+        "surface": {
+          "DEFAULT": "#FFFFFF",
+          "dark": "#1A1D1B",
+          "description": "Card backgrounds"
+        },
+        "muted": {
+          "DEFAULT": "#F0F0E8",
+          "foreground": "#6B7280"
+        },
+        "destructive": {
+          "DEFAULT": "#EF4444",
+          "foreground": "#FFFFFF"
+        }
+      },
+      "gradients": {
+        "hero_glow": "radial-gradient(circle at 50% 50%, rgba(224, 122, 95, 0.15) 0%, rgba(249, 249, 247, 0) 70%)",
+        "tracing_beam": "linear-gradient(90deg, transparent, #E07A5F, transparent)"
+      }
+    },
+    "visual_enhancers": {
+      "radius": {
+        "default": "rounded-xl",
+        "button": "rounded-full",
+        "card": "rounded-2xl"
+      },
+      "shadows": {
+        "soft": "0 4px 20px -2px rgba(26, 77, 46, 0.08)",
+        "hover": "0 10px 40px -10px rgba(26, 77, 46, 0.15)",
+        "inner": "inset 0 2px 4px 0 rgba(0, 0, 0, 0.06)"
+      },
+      "borders": {
+        "subtle": "border border-primary/10",
+        "glass": "border border-white/20"
+      },
+      "textures": {
+        "noise": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E\")"
+      }
+    },
+    "layout_strategies": {
+      "spacing": {
+        "base_scale": "Use 2x standard spacing. If p-4 is standard, use p-8.",
+        "container_padding": "px-6 md:px-12 lg:px-24",
+        "section_gap": "gap-16 md:gap-32"
+      },
+      "grids": {
+        "marketing": {
+          "name": "The Tetris Grid",
+          "classes": "grid grid-cols-1 md:grid-cols-12 gap-8",
+          "rules": "Asymmetry is key. Use col-span-7 vs col-span-5. Never 50/50 split."
+        },
+        "dashboard": {
+          "name": "The Control Room",
+          "classes": "grid grid-cols-1 md:grid-cols-4 gap-6",
+          "rules": "Dense, information-rich. Use row-span-2 for primary charts."
+        }
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-accent text-accent-foreground hover:bg-accent/90 rounded-full px-8 py-6 text-lg font-semibold shadow-soft transition-all hover:scale-105 active:scale-95",
+        "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 rounded-full px-6 py-6 text-lg font-medium",
+        "ghost": "hover:bg-primary/5 text-primary font-medium rounded-full px-6 py-4"
+      },
+      "cards": {
+        "feature": "bg-surface border-subtle rounded-3xl p-8 hover:shadow-hover transition-all duration-300 group relative overflow-hidden",
+        "dashboard": "bg-surface border-subtle rounded-xl p-6 shadow-sm"
+      },
+      "inputs": {
+        "default": "h-12 rounded-lg border-input bg-background px-4 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+      }
+    },
+    "motion": {
+      "transitions": {
+        "default": "transition-all duration-300 ease-out",
+        "slow": "transition-all duration-700 ease-in-out"
+      },
+      "animations": {
+        "fade_in_up": "animate-in fade-in slide-in-from-bottom-8 duration-700",
+        "hover_lift": "hover:-translate-y-1 hover:shadow-lg"
+      }
+    },
+    "accessibility": {
+      "contrast": "Ensure 4.5:1 for normal text. Use APCA standards.",
+      "focus": "Visible focus rings on all interactive elements.",
+      "reduced_motion": "Respect prefers-reduced-motion media query.",
+      "testing": "All interactive elements must have data-testid attributes."
+    },
+    "media": {
+      "image_urls": {
+        "hero": {
+          "url": "https://images.pexels.com/photos/5206923/pexels-photo-5206923.jpeg",
+          "alt": "Empathetic doctor consulting with patient",
+          "usage": "Landing Page Hero Section - Right side or Background with overlay"
+        },
+        "pharmacy_feature": {
+          "url": "https://images.pexels.com/photos/8015779/pexels-photo-8015779.jpeg",
+          "alt": "Clean modern pharmacy bottles",
+          "usage": "Pharmacy Store Section / Feature Card"
+        },
+        "senior_care": {
+          "url": "https://images.pexels.com/photos/6787959/pexels-photo-6787959.jpeg",
+          "alt": "Happy senior patient using tablet",
+          "usage": "Accessibility/Voice Assistant Feature Section"
+        }
+      },
+      "icons": {
+        "library": "lucide-react",
+        "style": "Stroke width 1.5px for elegance, 2px for UI controls"
+      }
+    },
+    "3d_libraries": {
+      "primary": "None required for MVP to maintain accessibility/performance on low-end devices.",
+      "optional": "Framer Motion for 2D layout transitions."
+    },
+    "instructions_to_main_agent": [
+      "1. SETUP: Install 'lucide-react', 'framer-motion', 'clsx', 'tailwind-merge' immediately.",
+      "2. THEME: Update tailwind.config.js with the specific color palette defined above. Do not use default Tailwind colors.",
+      "3. FONTS: Add the Google Fonts import to index.css immediately.",
+      "4. LAYOUT: Implement the 'Tetris Grid' for the landing page. Do not create a stacked block layout.",
+      "5. COMPONENTS: Use Shadcn UI logic but completely override the styles with the 'visual_enhancers' defined above.",
+      "6. IMAGES: Use the provided Pexels URLs. Do not use placeholders.",
+      "7. TESTING: Add data-testid to every button, input, and link."
+    ],
+    "universal_guidelines": [
+      "Avoid 'AI Slop' - no generic centered layouts.",
+      "Dark colors must be solid, not gradients.",
+      "Use glassmorphism with backdrop-blur-xl for headers/overlays.",
+      "No 'transition: all'. Animate specific properties.",
+      "Never center align the App container.",
+      "Use 'sonner' for toasts.",
+      "Export components as named exports.",
+      "Export pages as default exports."
+    ]
+  }
+}
